@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { twMerge } from "tailwind-merge";
 
-import { MdInput, MdLogout, MdMenu, MdSmartButton } from "react-icons/md";
+import { MdInput, MdLogin, MdLogout, MdMenu, MdSmartButton } from "react-icons/md";
 import { usePathname } from "next/navigation";
 import { FaTable } from "react-icons/fa";
 
@@ -20,6 +20,11 @@ const links = [
     label: "Table",
     href: "/table",
     icon: <FaTable />,
+  },
+  {
+    label: "Login",
+    href: "/login",
+    icon: <MdLogin />,
   },
 ];
 

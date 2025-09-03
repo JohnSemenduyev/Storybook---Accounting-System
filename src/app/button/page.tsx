@@ -1,5 +1,6 @@
 import Button from "@/components/Button/Button";
 import Layout from "@/components/Layout";
+import PaginationDummy from "@/components/Pagination";
 import React from "react";
 import {
   FaFileExport,
@@ -35,7 +36,7 @@ const ButtonComp = () => {
       <div className="flex flex-col mt-10 gap-4">
         <h2 className="font-bold text-xl">Actions Button</h2>
         <div className="flex items-center gap-4">
-            <FiEye size={20}/>
+          <FiEye size={20} />
           <FaFileExport className="cursor-pointer" size={19} />
           <IoMdMail size={20} className="cursor-pointer" />
 
@@ -52,6 +53,8 @@ const ButtonComp = () => {
             className="cursor-pointer text-red-500 hover:text-red-700"
           />
         </div>
+        <h2 className="font-bold text-xl mt-10">Pagination</h2>
+        <PaginationDummy />
       </div>
     </Layout>
   );
